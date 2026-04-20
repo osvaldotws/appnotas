@@ -58,6 +58,7 @@ class NoteEditorActivity : BaseActivity() {
     private var hasUnsavedChanges = false
     private var isPinnedForNewNote = false
     private var isMarkdownMode = false
+    private var isRecreating = false // Flag to prevent infinite recreation loops
     
     // Markdown toolbar and preview
     private lateinit var markdownToolbar: MarkdownToolbar
@@ -152,8 +153,17 @@ class NoteEditorActivity : BaseActivity() {
     
     override fun onResume() {
         super.onResume()
+        // Reset the recreation flag after activity resumes
+        isRecreating = false
         // Re-apply editor settings when returning from settings
         checkMarkdownMode()
+    }
+    
+    override fun recreate() {
+        if (!isRecreating) {
+            isRecreating = true
+            super.recreate()
+        }
     }
 
     private fun setupViews() {

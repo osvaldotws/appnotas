@@ -29,6 +29,7 @@ class TrashActivity : BaseActivity() {
     private lateinit var binding: ActivityTrashBinding
     private val viewModel: MainViewModel by viewModels()
     private lateinit var noteAdapter: NoteAdapter
+    private var isRecreating = false // Flag to prevent infinite recreation loops
 
     companion object {
         private const val TRASH_RETENTION_DAYS = 30
@@ -52,6 +53,19 @@ class TrashActivity : BaseActivity() {
 
         // Clean up old trash items (older than retention period)
         cleanOldTrash()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // Reset the recreation flag after activity resumes
+        isRecreating = false
+    }
+    
+    override fun recreate() {
+        if (!isRecreating) {
+            isRecreating = true
+            super.recreate()
+        }
     }
 
     private fun setupRecyclerView() {

@@ -22,6 +22,7 @@ class SettingsActivity : BaseActivity() {
     private lateinit var binding: ActivitySettingsBinding
     private lateinit var settingsAdapter: SettingsAdapter
     private val viewModel: MainViewModel by viewModels()
+    private var isRecreating = false // Flag to prevent infinite recreation loops
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -36,6 +37,19 @@ class SettingsActivity : BaseActivity() {
 
         setupRecyclerView()
         loadSettings()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // Reset the recreation flag after activity resumes
+        isRecreating = false
+    }
+    
+    override fun recreate() {
+        if (!isRecreating) {
+            isRecreating = true
+            super.recreate()
+        }
     }
 
     private fun setupRecyclerView() {
@@ -434,7 +448,10 @@ class SettingsActivity : BaseActivity() {
                         loadSettings() // Reload to update subtitle
                         dialog.dismiss()
                         // Recreate activity to apply theme change immediately
-                        recreate()
+                        if (!isRecreating) {
+                            isRecreating = true
+                            recreate()
+                        }
                     }
                 }
                 .show()
@@ -466,7 +483,10 @@ class SettingsActivity : BaseActivity() {
                         loadSettings() // Reload to update subtitle
                         dialog.dismiss()
                         // Recreate activity to apply color scheme change immediately
-                        recreate()
+                        if (!isRecreating) {
+                            isRecreating = true
+                            recreate()
+                        }
                     }
                 }
                 .show()
@@ -498,7 +518,10 @@ class SettingsActivity : BaseActivity() {
                         loadSettings() // Reload to update subtitle
                         dialog.dismiss()
                         // Recreate activity to apply font size change immediately
-                        recreate()
+                        if (!isRecreating) {
+                            isRecreating = true
+                            recreate()
+                        }
                     }
                 }
                 .show()
@@ -525,7 +548,10 @@ class SettingsActivity : BaseActivity() {
                         loadSettings() // Reload to update subtitle
                         dialog.dismiss()
                         // Recreate activity to apply view mode change immediately
-                        recreate()
+                        if (!isRecreating) {
+                            isRecreating = true
+                            recreate()
+                        }
                     }
                 }
                 .show()
@@ -560,7 +586,10 @@ class SettingsActivity : BaseActivity() {
                         loadSettings() // Reload to update subtitle
                         dialog.dismiss()
                         // Recreate activity to apply sort order change immediately
-                        recreate()
+                        if (!isRecreating) {
+                            isRecreating = true
+                            recreate()
+                        }
                     }
                 }
                 .show()

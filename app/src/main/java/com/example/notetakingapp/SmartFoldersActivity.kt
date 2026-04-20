@@ -33,6 +33,7 @@ class SmartFoldersActivity : BaseActivity() {
     private lateinit var categoryDao: CategoryDao
     private lateinit var tagDao: TagDao
     private lateinit var database: AppDatabase
+    private var isRecreating = false // Flag to prevent infinite recreation loops
 
     private val smartFoldersAdapter = SmartFoldersAdapter(
         onFolderClick = { folder -> showFolderNotes(folder) },
@@ -55,6 +56,19 @@ class SmartFoldersActivity : BaseActivity() {
         setupViews()
         loadSmartFolders()
         initializeSystemFolders()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // Reset the recreation flag after activity resumes
+        isRecreating = false
+    }
+    
+    override fun recreate() {
+        if (!isRecreating) {
+            isRecreating = true
+            super.recreate()
+        }
     }
 
     private fun initializeDatabase() {

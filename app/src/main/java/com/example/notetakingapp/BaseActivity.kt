@@ -86,6 +86,8 @@ abstract class BaseActivity : AppCompatActivity() {
      * Refreshes the activity with current theme settings
      */
     fun refreshTheme() {
+        // Only recreate if not already in the process of recreating
+        // This flag is managed by each subclass
         recreate()
     }
 }

@@ -31,6 +31,7 @@ import com.example.notetakingapp.util.NoteExportImportHelper
 import com.example.notetakingapp.util.PreferencesManager
 import com.google.android.material.chip.Chip
 import com.google.android.material.textfield.TextInputEditText
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
 
 class MainActivity : BaseActivity() {
@@ -84,38 +85,42 @@ class MainActivity : BaseActivity() {
         
         // Observe changes to view mode and apply dynamically
         lifecycleScope.launch {
-            mainPreferencesManager.notesViewMode.collect { mode ->
-                val newIsGrid = mode == "grid"
-                if (newIsGrid != isGridView) {
-                    isGridView = newIsGrid
-                    updateLayoutManager()
+            mainPreferencesManager.notesViewMode
+                .distinctUntilChanged()
+                .collect { mode ->
+                    val newIsGrid = mode == "grid"
+                    if (newIsGrid != isGridView) {
+                        isGridView = newIsGrid
+                        updateLayoutManager()
+                    }
                 }
-            }
         }
         
         // Observe changes to sort order and apply dynamically
         lifecycleScope.launch {
-            mainPreferencesManager.sortOrder.collect { order ->
-                applySortOrder(order)
-            }
+            mainPreferencesManager.sortOrder
+                .distinctUntilChanged()
+                .collect { order ->
+                    applySortOrder(order)
+                }
         }
         
         // Observe changes to color scheme and apply dynamically
         lifecycleScope.launch {
-            mainPreferencesManager.colorScheme.collect { scheme ->
-                applyColorScheme(scheme)
-            }
+            mainPreferencesManager.colorScheme
+                .distinctUntilChanged()
+                .collect { scheme ->
+                    applyColorScheme(scheme)
+                }
         }
         
         // Observe changes to markdown preview setting and update adapter
         lifecycleScope.launch {
-            mainPreferencesManager.enableMarkdownPreview.collect { showPreview ->
-                // Only recreate if not already in the process of recreating
-                if (!isRecreating) {
-                    isRecreating = true
-                    recreate()
+            mainPreferencesManager.enableMarkdownPreview
+                .distinctUntilChanged()
+                .collect { showPreview ->
+                    applyMarkdownPreviewSetting(showPreview)
                 }
-            }
         }
         
         // Check if opened from notification
@@ -134,6 +139,13 @@ class MainActivity : BaseActivity() {
         super.onResume()
         // Reset the recreation flag after activity resumes
         isRecreating = false
+    }
+    
+    override fun recreate() {
+        if (!isRecreating) {
+            isRecreating = true
+            super.recreate()
+        }
     }
     
     override fun onNewIntent(intent: Intent) {
@@ -766,6 +778,18 @@ class MainActivity : BaseActivity() {
         }
     }
 
+    /**
+     * Applies markdown preview setting changes
+     */
+    private fun applyMarkdownPreviewSetting(showPreview: Boolean) {
+        // Markdown preview setting change requires activity recreation
+        // Only recreate if not already in the process of recreating
+        if (!isRecreating) {
+            isRecreating = true
+            recreate()
+        }
+    }
+
     private fun showSortDialog() {
         val sortOptions = arrayOf(
             getString(R.string.sort_by_updated),
@@ -1043,5 +1067,7 @@ class MainActivity : BaseActivity() {
         super.onDestroy()
         // Securely clear sensitive data
         clearPassword()
+        // Reset recreation flag to prevent memory leaks
+        isRecreating = false
     }
 }
