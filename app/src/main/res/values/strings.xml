@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Note Taking App</string>
+    <string name="add_note">Add Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="delete_note">Delete Note</string>
+    <string name="search_notes">Search notes...</string>
+    <string name="title_hint">Title</string>
+    <string name="content_hint">Note content...</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="pin">Pin</string>
+    <string name="unpin">Unpin</string>
+    <string name="category">Category</string>
+    <string name="tags">Tags</string>
+    <string name="add_category">Add Category</string>
+    <string name="add_tag">Add Tag</string>
+    <string name="manage_categories">Manage Categories</string>
+    <string name="manage_tags">Manage Tags</string>
+    <string name="export_notes">Export Notes</string>
+    <string name="import_notes">Import Notes</string>
+    <string name="no_notes">No notes yet. Tap + to create one!</string>
+    <string name="note_deleted">Note deleted</string>
+    <string name="undo">Undo</string>
+    <string name="category_name">Category Name</string>
+    <string name="tag_name">Tag Name</string>
+    <string name="select_color">Select Color</string>
+    <string name="all_notes">All Notes</string>
+    <string name="filter_by_category">Filter by Category</string>
+    <string name="created_at">Created: %1$s</string>
+    <string name="updated_at">Updated: %1$s</string>
+    <string name="export_success">Notes exported successfully</string>
+    <string name="import_success">Notes imported successfully</string>
+    <string name="export_error">Error exporting notes</string>
+    <string name="import_error">Error importing notes</string>
+    <string name="confirm_delete">Confirm Delete</string>
+    <string name="confirm_delete_message">Are you sure you want to delete this note?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="category_added">Category added</string>
+    <string name="tag_added">Tag added</string>
+    <string name="title_required">Title is required</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="settings_general">General</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_editor">Editor</string>
+    <string name="settings_backup_sync">Backup &amp; Sync</string>
+    <string name="settings_ai_integration">AI Integration</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_advanced">Advanced</string>
+
+    <!-- Appearance Settings -->
+    <string name="theme_mode">Theme Mode</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="color_scheme">Color Scheme</string>
+    <string name="font_size">Font Size</string>
+    <string name="font_size_small">Small</string>
+    <string name="font_size_normal">Normal</string>
+    <string name="font_size_large">Large</string>
+    <string name="view_mode">View Mode</string>
+    <string name="view_list">List View</string>
+    <string name="view_grid">Grid View</string>
+    <string name="sort_order">Sort Order</string>
+    <string name="sort_by_title">By Title</string>
+    <string name="sort_by_created">By Created Date</string>
+    <string name="sort_by_updated">By Last Updated</string>
+    <string name="sort_by_category">By Category</string>
+
+    <!-- Editor Settings -->
+    <string name="default_note_type">Default Note Type</string>
+    <string name="auto_save_interval">Auto-save Interval</string>
+    <string name="show_line_numbers">Show Line Numbers</string>
+    <string name="enable_markdown_preview">Enable Markdown Preview</string>
+    <string name="spell_check">Spell Check</string>
+    <string name="markdown_support">Markdown Support</string>
+    <string name="code_highlighting">Code Syntax Highlighting</string>
+
+    <!-- Backup & Sync Settings -->
+    <string name="auto_backup">Automatic Backup</string>
+    <string name="backup_frequency">Backup Frequency</string>
+    <string name="backup_daily">Daily</string>
+    <string name="backup_weekly">Weekly</string>
+    <string name="backup_monthly">Monthly</string>
+    <string name="last_backup">Last Backup</string>
+    <string name="google_drive_setup">Google Drive Setup</string>
+    <string name="google_drive_client_id">Google Drive Client ID</string>
+    <string name="sync_to_cloud">Sync to Cloud</string>
+    <string name="export_format">Export Format</string>
+    <string name="format_json">JSON</string>
+    <string name="format_pdf">PDF</string>
+    <string name="format_txt">Text (TXT)</string>
+    <string name="format_html">HTML</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="backup_now">Backup Now</string>
+    <string name="restore_backup">Restore Backup</string>
+
+    <!-- AI Integration Settings -->
+    <string name="ai_provider">AI Provider</string>
+    <string name="ai_gemini">Google Gemini</string>
+    <string name="ai_chatgpt">OpenAI ChatGPT</string>
+    <string name="ai_qwen">Alibaba Qwen</string>
+    <string name="ai_deepseek">DeepSeek</string>
+    <string name="api_key">API Key</string>
+    <string name="gemini_api_key">Gemini API Key</string>
+    <string name="openai_api_key">OpenAI API Key</string>
+    <string name="qwen_api_key">Qwen API Key</string>
+    <string name="deepseek_api_key">DeepSeek API Key</string>
+    <string name="enter_api_key">Enter your API key</string>
+    <string name="api_key_saved">API key saved</string>
+    <string name="api_key_cleared">API key cleared</string>
+    <string name="test_connection">Test Connection</string>
+    <string name="connection_successful">Connection successful</string>
+    <string name="connection_failed">Connection failed</string>
+    <string name="ai_auto_tagging">Auto-tagging with AI</string>
+    <string name="ai_auto_categorization">Auto-categorization with AI</string>
+    <string name="ai_summary">Generate summaries with AI</string>
+    <string name="ai_features_require_api_key">AI features require an API key</string>
+
+    <!-- Security Settings -->
+    <string name="encryption">Encryption</string>
+    <string name="enable_encryption">Enable Encryption</string>
+    <string name="biometric_auth">Biometric Authentication</string>
+    <string name="app_lock">App Lock</string>
+    <string name="hide_private_notes">Hide Private Notes</string>
+    <string name="encrypt_individual_notes">Encrypt Individual Notes</string>
+    <string name="private_notes">Private Notes</string>
+
+    <!-- Notification Settings -->
+    <string name="reminder_notifications">Reminder Notifications</string>
+    <string name="notification_sound">Notification Sound</string>
+    <string name="vibration">Vibration</string>
+    <string name="reminders">Reminders</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="reminder_set">Reminder set</string>
+    <string name="reminder_removed">Reminder removed</string>
+
+    <!-- Advanced Settings -->
+    <string name="version_history">Version History</string>
+    <string name="max_versions">Maximum Versions per Note</string>
+    <string name="smart_folders">Smart Folders</string>
+    <string name="detect_duplicates">Detect Duplicates</string>
+    <string name="search_history">Search History</string>
+    <string name="ocr">OCR (Optical Character Recognition)</string>
+    <string name="voice_to_text">Voice to Text</string>
+    <string name="clear_search_history">Clear Search History</string>
+    <string name="search_history_cleared">Search history cleared</string>
+    <string name="data_management">Data Management</string>
+    <string name="clear_all_data">Clear All Data</string>
+    <string name="are_you_sure">Are you sure?</string>
+    <string name="this_action_cannot_be_undone">This action cannot be undone</string>
+
+    <!-- Note Features -->
+    <string name="archive">Archive</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="archived">Archived</string>
+    <string name="drafts">Drafts</string>
+    <string name="favorites">Favorites</string>
+    <string name="pinned">Pinned</string>
+    <string name="private_note">Private</string>
+    <string name="encrypted_note">Encrypted</string>
+    <string name="attachments">Attachments</string>
+    <string name="add_attachment">Add Attachment</string>
+    <string name="add_image">Add Image</string>
+    <string name="record_audio">Record Audio</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="recording">Recording...</string>
+    <string name="voice_input">Voice Input</string>
+    <string name="extract_text_from_image">Extract Text from Image (OCR)</string>
+    <string name="statistics">Statistics</string>
+    <string name="word_count">Word Count</string>
+    <string name="character_count">Character Count</string>
+    <string name="reading_time">Reading Time</string>
+    <string name="minutes">%d min</string>
+    <string name="seconds">%d sec</string>
+    <string name="link_to_note">Link to Note</string>
+    <string name="linked_notes">Linked Notes</string>
+    <string name="calendar_view">Calendar View</string>
+    <string name="recurring_note">Recurring Note</string>
+    <string name="share_note">Share Note</string>
+    <string name="note_shared">Note shared</string>
+
+    <!-- Actions -->
+    <string name="select_multiple">Select Multiple</string>
+    <string name="select_all">Select All</string>
+    <string name="selected_count">Selected: %d</string>
+    <string name="move_to">Move to</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="mark_as_favorite">Mark as Favorite</string>
+    <string name="swipe_left_action">Swipe Left Action</string>
+    <string name="swipe_right_action">Swipe Right Action</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_none">None</string>
+
+    <!-- Version History -->
+    <string name="version_history_title">Version History</string>
+    <string name="restore_version">Restore This Version</string>
+    <string name="version_number">Version %d</string>
+    <string name="auto_saved">Auto-saved</string>
+    <string name="manual_snapshot">Manual Snapshot</string>
+    <string name="changes_summary">Changes Summary</string>
+    <string name="no_version_history">No version history available</string>
+
+    <!-- Smart Folders -->
+    <string name="create_smart_folder">Create Smart Folder</string>
+    <string name="smart_folder_rules">Folder Rules</string>
+    <string name="rule_contains_tag">Contains Tag</string>
+    <string name="rule_created_within">Created Within</string>
+    <string name="rule_modified_within">Modified Within</string>
+    <string name="rule_has_reminder">Has Reminder</string>
+    <string name="rule_is_pinned">Is Pinned</string>
+    <string name="last_week">Last Week</string>
+    <string name="last_month">Last Month</string>
+    <string name="last_year">Last Year</string>
+
+    <!-- Export/Import Enhanced -->
+    <string name="export_selected">Export Selected</string>
+    <string name="export_all">Export All</string>
+    <string name="export_with_attachments">Include Attachments</string>
+    <string name="export_with_metadata">Include Metadata</string>
+    <string name="select_export_format">Select Export Format</string>
+    <string name="import_in_progress">Import in progress...</string>
+    <string name="export_in_progress">Export in progress...</string>
+    <string name="backup_complete">Backup complete</string>
+    <string name="backup_failed">Backup failed</string>
+
+    <!-- Duplicate Detection -->
+    <string name="duplicate_detected">Duplicate Detected</string>
+    <string name="duplicate_note_message">A similar note already exists. Create anyway?</string>
+    <string name="create_duplicate">Create Anyway</string>
+    <string name="go_to_existing">Go to Existing</string>
+
+    <!-- Search -->
+    <string name="recent_searches">Recent Searches</string>
+    <string name="clear_recent">Clear Recent</string>
+    <string name="advanced_search">Advanced Search</string>
+    <string name="search_by_date">Search by Date</string>
+    <string name="search_by_category_filter">Filter by Category</string>
+    <string name="search_by_tag_filter">Filter by Tag</string>
+    <string name="search_pinned_only">Pinned Only</string>
+    <string name="search_archived">Include Archived</string>
+
+    <!-- Error Messages -->
+    <string name="error_saving">Error saving note</string>
+    <string name="error_loading">Error loading note</string>
+    <string name="error_deleting">Error deleting note</string>
+    <string name="permission_required">Permission required</string>
+    <string name="storage_permission_denied">Storage permission denied</string>
+    <string name="microphone_permission_denied">Microphone permission denied</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+    <string name="location_permission_denied">Location permission denied</string>
+    <string name="invalid_api_key">Invalid API key</string>
+    <string name="network_error">Network error</string>
+    <string name="no_internet_connection">No internet connection</string>
+
+    <!-- Saving Status -->
+    <string name="saving">Saving...</string>
+    <string name="saved">Saved</string>
+    <string name="unsaved_changes">Unsaved changes</string>
+    <string name="auto_saved_indicator">Auto-saved</string>
+
+    <!-- Calendar -->
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="this_week">This Week</string>
+    <string name="next_week">Next Week</string>
+
+    <!-- Checklist -->
+    <string name="checklist">Checklist</string>
+    <string name="add_item">Add Item</string>
+    <string name="task_completed">Task completed</string>
+    <string name="task_pending">Task pending</string>
+    <string name="completed">Completed</string>
+    <string name="pending">Pending</string>
+
+    <!-- Tables -->
+    <string name="insert_table">Insert Table</string>
+    <string name="rows">Rows</string>
+    <string name="columns">Columns</string>
+    <string name="table_inserted">Table inserted</string>
+
+    <!-- Links -->
+    <string name="insert_link">Insert Link</string>
+    <string name="url">URL</string>
+    <string name="link_text">Link Text</string>
+    <string name="open_link">Open Link</string>
+
+    <!-- Code Block -->
+    <string name="insert_code_block">Insert Code Block</string>
+    <string name="language">Language</string>
+    <string name="code_block_inserted">Code block inserted</string>
+
+    <!-- Templates -->
+    <string name="templates">Templates</string>
+    <string name="daily_journal">Daily Journal</string>
+    <string name="weekly_review">Weekly Review</string>
+    <string name="meeting_notes">Meeting Notes</string>
+    <string name="todo_list">To-Do List</string>
+    <string name="use_template">Use Template</string>
+
+    <!-- Habit Tracking -->
+    <string name="habit_tracker">Habit Tracker</string>
+    <string name="new_habit">New Habit</string>
+    <string name="streak">Streak</string>
+    <string name="days">days</string>
+    <string name="habit_logged">Habit logged</string>
+
+    <!-- Goal Tracking -->
+    <string name="goal_tracker">Goal Tracker</string>
+    <string name="new_goal">New Goal</string>
+    <string name="progress">Progress</string>
+    <string name="target">Target</string>
+    <string name="deadline">Deadline</string>
+
+    <!-- Time Tracking -->
+    <string name="time_tracker">Time Tracker</string>
+    <string name="start_timer">Start Timer</string>
+    <string name="stop_timer">Stop Timer</string>
+    <string name="elapsed_time">Elapsed Time</string>
+
+    <!-- Location Based -->
+    <string name="location_reminder">Location-based Reminder</string>
+    <string name="current_location">Current Location</string>
+    <string name="select_location">Select Location</string>
+    <string name="arrive_at_location">When arriving at location</string>
+    <string name="leave_location">When leaving location</string>
+
+    <!-- Additional Settings Strings -->
+    <string name="blue">Blue</string>
+    <string name="configure">Configure</string>
+    <string name="not_configured">Not configured</string>
+    <string name="setting_updated">Setting updated</string>
+    <string name="clear">Clear</string>
+    <string name="google_drive_config">Google Drive Configuration</string>
+    <string name="ai_api_configuration">AI API Configuration</string>
+    <string name="configure_api_credentials">Configure API credentials</string>
+    <string name="configure_ai_apis">Configure Gemini, ChatGPT, Qwen, DeepSeek APIs</string>
+    <string name="api_configuration">API Configuration</string>
+    <string name="google_drive_api_key">Google Drive API Key</string>
+    <string name="google_drive_api_secret">Google Drive API Secret</string>
+    <string name="enter_api_secret">Enter your API secret</string>
+    <string name="api_secret_saved">API secret saved</string>
+    <string name="api_secret_cleared">API secret cleared</string>
+    <string name="test_api_connection">Test API Connection</string>
+    <string name="connection_test_success">Connection test successful!</string>
+    <string name="connection_test_failed">Connection test failed. Please check your API key.</string>
+    
+    <!-- Markdown Toolbar -->
+    <string name="md_bold">Bold</string>
+    <string name="md_italic">Italic</string>
+    <string name="md_heading">Heading</string>
+    <string name="md_list">List</string>
+    <string name="md_checkbox">Checkbox</string>
+    <string name="md_link">Link</string>
+    <string name="md_code">Code</string>
+    <string name="md_table">Table</string>
+    <string name="md_quote">Quote</string>
+    <string name="md_preview">Preview</string>
+    <string name="link_text_hint">Link text</string>
+    <string name="link_url_hint">URL (https://...)</string>
+    <string name="insert">Insert</string>
+    <string name="code_inline">Inline Code</string>
+    <string name="code_block">Code Block</string>
+    <string name="select_language">Select Language</string>
+    <string name="code_hint">Enter code...</string>
+    <string name="table_rows_hint">Rows</string>
+    <string name="table_cols_hint">Columns</string>
+    
+    <!-- Auto-save Status Messages -->
+    <string name="auto_save_typing">Typing... will auto-save in 2 seconds</string>
+    <string name="auto_save_failed">Auto-save failed</string>
+    
+    <!-- Sort and View Mode Strings -->
+    <string name="sorted_by">Sorted by</string>
+    <string name="selection_mode_disabled">Selection mode disabled</string>
+    <string name="selection_mode_enabled">Selection mode enabled. Tap notes to select them.</string>
+    <string name="long_press_to_select">Long press on a note to start selection</string>
+
+    <!-- Additional Strings for MainActivity -->
+    <string name="deleted_notes_count">Deleted %d notes</string>
+    <string name="archived_notes_count">Archived %d notes</string>
+    <string name="updated_notes_count">Updated %d notes</string>
+    <string name="note_deleted_toast">Note deleted</string>
+    <string name="note_archived_toast">Note archived</string>
+    <string name="note_pinned">Note pinned</string>
+    <string name="note_unpinned">Note unpinned</string>
+    <string name="category_already_exists">Category \'%s\' already exists</string>
+    <string name="tag_already_exists">Tag \'%s\' already exists</string>
+    <string name="view_grid_label">Grid</string>
+    <string name="view_list_label">List</string>
+    <string name="switched_to_view">Switched to %s view</string>
+    <string name="protect_export">Protect Export</string>
+    <string name="protect_export_message">Do you want to protect the file with a password?</string>
+    <string name="password_optional">Password (optional)</string>
+    <string name="encrypted">Encrypted</string>
+    <string name="no_password_exporting_plain">No password - exporting without encryption</string>
+    <string name="not_encrypted">Not Encrypted</string>
+    <string name="encrypted_file">Encrypted File</string>
+    <string name="encrypted_file_message">This file appears to be encrypted. Enter the password to decrypt.</string>
+    <string name="password">Password</string>
+    <string name="decrypt_and_import">Decrypt and Import</string>
+    <string name="password_required">Password required</string>
+
+    <!-- NoteEditorActivity Strings -->
+    <string name="save_note_first">Save the note first to view version history</string>
+    <string name="remove_reminder_question">Remove this reminder?</string>
+    <string name="notification_permission_denied">Notification permission denied. Reminders won\'t work without it.</string>
+    <string name="change_reminder">Change Reminder</string>
+    <string name="failed_to_start_recording">Failed to start recording</string>
+    <string name="delete_audio_recording">Delete this audio recording?</string>
+    <string name="delete_attachment">Delete this attachment?</string>
+    <string name="view_image">View Image</string>
+    <string name="cannot_open_image">Cannot open image</string>
+    <string name="unsaved_changes_message">You have unsaved changes. Do you want to save them?</string>
+    <string name="auto_saved_before_update">Auto-saved before update</string>
+    <string name="initial_version">Initial version</string>
+
+    <!-- Attachment & Audio Strings -->
+    <string name="attachment_label">Attachment</string>
+    <string name="audio_recording">Audio Recording</string>
+    <string name="bytes_short">B</string>
+    <string name="kilobytes_short">KB</string>
+    <string name="megabytes_short">MB</string>
+    <string name="gigabytes_short">GB</string>
+
+    <!-- Statistics & Other Strings -->
+    <string name="uncategorized">Uncategorized</string>
+    <string name="no_categories_yet">No categories yet</string>
+    <string name="notes_by_category">Notes by Category</string>
+    <string name="notes_created">Notes Created</string>
+    <string name="no_tags_yet">No tags yet</string>
+    <string name="tag_usage">Tag Usage</string>
+    <string name="version_restored">Version restored successfully</string>
+    <string name="api_key_not_configured">API key not configured</string>
+    <string name="connection_test_success_msg">Connection test successful!</string>
+    <string name="connection_test_failed_msg">Connection test failed. Please check your API key.</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_green">Green</string>
+    <string name="color_purple">Purple</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_red">Red</string>
+    <string name="color_teal">Teal</string>
+    <string name="unlimited">Unlimited</string>
+    <string name="reminder_label">Reminder</string>
+    <string name="note_reminders">Note Reminders</string>
+    <string name="notifications_for_note_reminders">Notifications for note reminders</string>
+    <string name="note_reminder_channel">Note Reminder</string>
+    <string name="audio_recording_error">Audio recording error</string>
+    <string name="client_error">Client error</string>
+    <string name="network_error_toast">Network error</string>
+    <string name="insufficient_storage">Insufficient storage</string>
+    <string name="speech_recognition_not_available">Speech recognition not available</string>
+    <string name="tap_to_speak">Tap the microphone to start speaking</string>
+    <string name="listening">Listening...</string>
+    <string name="failed_to_upload_backup">Failed to upload backup</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="google_drive_app_name">NoteTakingApp</string>
+    <string name="summary_label">Summary</string>
+    <string name="total_notes">Total Notes</string>
+    <string name="total_words">Total Words</string>
+    <string name="avg_read_time">Avg Read Time</string>
+    <string name="pinned_label">Pinned</string>
+    <string name="drafts_label">Drafts</string>
+    <string name="notes_created_per_week">Notes Created Per Week</string>
+    <string name="top_tags_usage">Top Tags Usage</string>
+    <string name="unsaved_changes_indicator">Unsaved changes...</string>
+    <string name="not_configured_status">Not configured</string>
+    <string name="ai_providers">AI Providers</string>
+    <string name="google_gemini">Google Gemini</string>
+    <string name="openai_chatgpt">OpenAI ChatGPT</string>
+    <string name="alibaba_qwen">Alibaba Qwen</string>
+    <string name="deepseek">DeepSeek</string>
+    <string name="title_label">Title</string>
+    <string name="date_label">Date</string>
+    <string name="change_summary_label">Change Summary</string>
+    <string name="content_label">Content</string>
+    <string name="version_n">Version %d</string>
+    <string name="auto_saved_label">Auto-saved</string>
+    <string name="view_details">View Details</string>
+    <string name="recording_time">00:00</string>
+
+    <!-- Trash / Recycle Bin Strings -->
+    <string name="trash">Trash</string>
+    <string name="trash_info" formatted="false">%d items in trash • Automatically deleted after %d days</string>
+    <string name="trash_empty">Trash Empty</string>
+    <string name="trash_empty_message">Trash is empty</string>
+    <string name="trash_empty_subtitle">Deleted notes will appear here and be automatically removed after 30 days</string>
+    <string name="empty_trash">Empty Trash</string>
+    <string name="empty_trash_confirmation">Are you sure you want to permanently delete all items in the trash? This action cannot be undone.</string>
+    <string name="empty">Empty</string>
+    <string name="restore_note">Restore Note</string>
+    <string name="permanently_delete">Permanently Delete</string>
+    <string name="permanent_delete_warning">Are you sure you want to permanently delete \"%s\"? This action cannot be undone.</string>
+    <string name="note_restored">\"%s\" restored successfully</string>
+    <string name="note_permanently_deleted">\"%s\" permanently deleted</string>
+    <string name="trash_emptied">Trash emptied</string>
+    <string name="trash_already_empty">Trash is already empty</string>
+
+    <!-- Auto Backup Strings -->
+    <string name="auto_backup_enabled">Auto-backup enabled</string>
+    <string name="auto_backup_disabled">Auto-backup disabled</string>
+</resources>

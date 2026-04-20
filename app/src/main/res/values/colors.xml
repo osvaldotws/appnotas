@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent_color">#FF4081</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider_color">#BDBDBD</color>
+    
+    <!-- Swipe action colors -->
+    <color name="swipe_archive">#FF9800</color>
+    <color name="swipe_delete">#F44336</color>
+    <color name="swipe_pin">#4CAF50</color>
+    <color name="swipe_favorite">#FFC107</color>
+    
+    <!-- Blue color scheme (default) -->
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_primary_dark">#1976D2</color>
+    <color name="blue_accent">#FF4081</color>
+    
+    <!-- Green color scheme -->
+    <color name="green_primary">#4CAF50</color>
+    <color name="green_primary_dark">#388E3C</color>
+    <color name="green_accent">#FFC107</color>
+    
+    <!-- Purple color scheme -->
+    <color name="purple_primary">#9C27B0</color>
+    <color name="purple_primary_dark">#7B1FA2</color>
+    <color name="purple_accent">#FFEB3B</color>
+    
+    <!-- Orange color scheme -->
+    <color name="orange_primary">#FF9800</color>
+    <color name="orange_primary_dark">#F57C00</color>
+    <color name="orange_accent">#2196F3</color>
+    
+    <!-- Red color scheme -->
+    <color name="red_primary">#F44336</color>
+    <color name="red_primary_dark">#D32F2F</color>
+    <color name="red_accent">#2196F3</color>
+    
+    <!-- Teal color scheme -->
+    <color name="teal_primary">#009688</color>
+    <color name="teal_primary_dark">#00796B</color>
+    <color name="teal_accent">#FF5722</color>
+    
+    <!-- Additional colors needed -->
+    <color name="error_color">#F44336</color>
+    <color name="primary_light">#BBDEFB</color>
+</resources>

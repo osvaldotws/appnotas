@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="primary_color">#90CAF9</color>
+    <color name="primary_dark">#64B5F6</color>
+    <color name="accent_color">#F48FB1</color>
+    <color name="background_light">#121212</color>
+    <color name="background_card">#1E1E1E</color>
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="divider_color">#424242</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="error">#CF6679</color>
+    <color name="on_background">#E0E0E0</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="note_background">#2D2D2D</color>
+    <color name="editor_background">#1E1E1E</color>
+    <color name="toolbar_background">#1A1A1A</color>
+    <color name="chip_background">#333333</color>
+    <color name="chip_stroke">#555555</color>
+    <color name="search_background">#2D2D2D</color>
+    <color name="dialog_background">#2D2D2D</color>
+</resources>

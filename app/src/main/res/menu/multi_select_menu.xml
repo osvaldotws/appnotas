@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_select_all"
+        android:title="@string/select_all"
+        android:icon="@drawable/ic_note"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_pin_selected"
+        android:title="@string/action_pin"
+        android:icon="@android:drawable/ic_lock_idle_lock"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_archive_selected"
+        android:title="@string/action_archive"
+        android:icon="@android:drawable/ic_menu_upload"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_move_selected"
+        android:title="@string/move_to"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_delete_selected"
+        android:title="@string/delete"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="ifRoom" />
+
+</menu>

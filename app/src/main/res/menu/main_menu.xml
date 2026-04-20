@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search_advanced"
+        android:title="@string/advanced_search"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_statistics"
+        android:title="@string/statistics"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_view_mode"
+        android:title="@string/view_mode"
+        android:icon="@android:drawable/ic_menu_view"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/sort_order"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_select_multiple"
+        android:title="@string/select_multiple"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_all_notes"
+        android:title="@string/all_notes"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_archived"
+        android:title="@string/archived"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_drafts"
+        android:title="@string/drafts"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_favorites"
+        android:title="@string/favorites"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_calendar"
+        android:title="@string/calendar_view"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_trash"
+        android:title="@string/trash"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_manage_categories"
+        android:title="@string/manage_categories"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_manage_tags"
+        android:title="@string/manage_tags"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_export"
+        android:title="@string/export_notes"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_import"
+        android:title="@string/import_notes"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/settings"
+        android:icon="@android:drawable/ic_menu_preferences"
+        app:showAsAction="ifRoom" />
+
+</menu>
