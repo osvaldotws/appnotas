@@ -1,17 +1,57 @@
-# Gradle files
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.a
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
 .gradle/
+
+# Build directories (common in Android/Kotlin projects)
 build/
+app/build/
+.intermediates/
+.externalNativeBuild/
+captures/
 
-# IntelliJ/Android Studio
+# IDE files
+.vscode/
 .idea/
-*.iml
-out/
+*.swp
+*.swo
+*.tmp
 
-# Local configuration
-local.properties
+# System files
 .DS_Store
-jdk/
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Android specific
 *.apk
-*.tar.gz
-*.jks
-.kotlin/
+*.aar
+local.properties
+```
